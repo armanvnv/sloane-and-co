@@ -13,7 +13,7 @@ import PauseIcon from '@mui/icons-material/Pause'
 import PlayArrowIcon from '@mui/icons-material/PlayArrow'
 import {useNavigate} from 'react-router-dom'
 import About1 from '../assets/Images/About1.png'
-import About2 from '../assets/Images/About2.png'
+import About2 from '../assets/Images/ABout2.png'
 import About3 from '../assets/Images/About3.png'
 
 const images = [About1,About2,About3]
